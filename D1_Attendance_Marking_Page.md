@@ -1,3 +1,5 @@
+<html> 
+<body>
 Please fill this form & Click "Submit" button. 
 <form action="https://attapp3.azurewebsites.net/postgressApp/insert" method="get">
 <input type="text" name="employeeId">
@@ -6,3 +8,5 @@ Please fill this form & Click "Submit" button.
 <input type="text" name="employeeAddress">
 <input type="submit">
 </form>
+</body>
+</html>
